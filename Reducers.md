@@ -2,7 +2,7 @@
 This reducer captures block's slot and block's hash by tx_hash.
 e.g. 
 
-Configuration:
+### Configuration:
 ```
 [[reducers]]
 type = "PointByTx"
