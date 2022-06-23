@@ -1,5 +1,5 @@
 ## PointByTx (point_by_tx.rs)
-This reducer captures block's slot and block's hash by tx_hash.
+This reducer captures block's slot and block's hash by transaction hash.
 
 #### Configuration:
 ```
