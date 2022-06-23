@@ -17,6 +17,11 @@ Example
 **transaction_id:** 4bfe0ed43054abf3292289c679d3b1e0ea5e262daf0d9e29e6e01f633de8e8fb
 [https://cardanoscan.io/transaction/4bfe0ed43054abf3292289c679d3b1e0ea5e262daf0d9e29e6e01f633de8e8fb](https://cardanoscan.io/transaction/4bfe0ed43054abf3292289c679d3b1e0ea5e262daf0d9e29e6e01f633de8e8fb)
 
-**block_slot:** 64408379``
+***
+
+**block_slot:** 64408379
+
+***
+
 **block_hash:** c06323594845ec819287745411c17e8284a4c09b8a244bd802d8fca89fe1e9a1
 [https://adapools.org/blocks/c06323594845ec819287745411c17e8284a4c09b8a244bd802d8fca89fe1e9a1](https://adapools.org/blocks/c06323594845ec819287745411c17e8284a4c09b8a244bd802d8fca89fe1e9a1)
